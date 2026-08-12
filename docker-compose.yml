@@ -1,0 +1,29 @@
+services:
+  # Наш веб-сервер
+  web:
+    image: nginx:alpine
+    container_name: web_proxy
+    ports:
+      - "8080:80"
+    volumes:
+      - ./html:/usr/share/nginx/html
+    restart: always
+
+  # База данных мониторинга
+  prometheus:
+    image: prom/prometheus:v2.47.0
+    container_name: prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    restart: always
+
+  # Сборщик системных метрик
+  node-exporter:
+    image: prom/node-exporter:v1.6.1
+    container_name: node_exporter
+    ports:
+      - "9100:9100"
+    restart: always
+
