@@ -5,7 +5,9 @@
  Веб-сервер: Nginx (Alpine-based, легкий и производительный)
  Мониторинг: Prometheus (v2.47.0) — база данных временных рядов (TSDB)
  Сборщик системных метрик: Node Exporter (v1.6.1) — сборщик метрик ядра ОС Linux
----
+
+
+
 📐 Архитектура проекта
 <p align="center">
   <img src="https://github.com/user-attachments/assets/38af787f-29f7-4948-9812-606a4ed4a4ba" alt="Схема архитектуры проекта" max-width="100%">
