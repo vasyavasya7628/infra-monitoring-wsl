@@ -7,7 +7,10 @@
  Сборщик системных метрик: Node Exporter (v1.6.1) — сборщик метрик ядра ОС Linux
 ---
 📐 Архитектура проекта
-<img width="282" height="312" alt="Диаграмма без названия drawio" src="https://github.com/user-attachments/assets/38af787f-29f7-4948-9812-606a4ed4a4ba" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/38af787f-29f7-4948-9812-606a4ed4a4ba" alt="Схема архитектуры проекта" max-width="100%">
+</p>
+
 
 1. Nginx (web_proxy): Принимает внешние HTTP-запросы на порту 8080 и отдает статическую веб-страницу.
 2. Node Exporter (node_exporter): Работает внутри контейнера, собирает низкоуровневые метрики ОС Linux и экспортирует их по HTTP на порт 9100.
